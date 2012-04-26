@@ -11,10 +11,6 @@
 
 4. for non root users, should allow config of the port that is used for documentation
 
-5. fix or document inconsistency
-  - you can post a new node with just the attributes
-  - you can post a new node with just the file
-  - you can not put to an existing node just the attributes or file, you must put both.
 
 
 
