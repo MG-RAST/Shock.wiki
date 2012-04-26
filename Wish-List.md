@@ -2,4 +2,6 @@
 
 2. need a server script that execs the shock-server in the background
 
+3. need a message printed to log if server fails to start or if abruptly terminates
+
 
