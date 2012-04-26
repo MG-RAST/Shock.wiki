@@ -7,6 +7,9 @@
   * verify that ports are availaboe
   * verify that mongo is running
   * verify that data dir exists and is writable
+  * tell me something useful when I try to start the server as a nonroot user cause shock-server delivers documentation on port 80 and 80 is less than 1000
+
+4. for non root users, should allow config of the port that is used for documentation
 
 
 
