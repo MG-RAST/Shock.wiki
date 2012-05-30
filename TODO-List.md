@@ -11,6 +11,8 @@
 
 4. for non root users, should allow config of the port that is used for documentation, in fact, the server should not run as root anyways, it should run as shock therefore port 80 is out of bounds.
 
+5. Configuration data in log file contains too much inforamtion.
+
 
 
 
