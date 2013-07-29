@@ -4,9 +4,10 @@ Make sure the shock-client command is in your path. You will also need access to
 
 1. Set up your .shock-client.cfg file in your home directory. The only changes that I had to make to the template was set the server url.
 
-[server]
+`[server]
 # the url requires the protocol (http) and port (7044)
-url=http://localhost:7044
+url=http://localhost:7044`
+
 
 2. Authenticate with shock server. For this I'm using the Globus Online
 
