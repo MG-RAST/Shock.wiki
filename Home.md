@@ -2,7 +2,7 @@ Shock Client Command Line Interface:
 
 This is the output from the shock-client help command.
 
-# shock-client help 
+shock-client help 
 Usage: shock-client <command> [options...] [args..]
 Global Options:
     -conf                       Config file location (default ~/.shock-client.cfg)
