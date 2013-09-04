@@ -12,6 +12,7 @@ url=http://localhost:7044
 **2. Authenticate with shock server.** For this I'm using the Globus Online.
 
 shock-client auth show
+
 shock-client set
 
 **3. Upload some data.**
