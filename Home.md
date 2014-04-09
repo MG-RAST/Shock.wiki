@@ -6,4 +6,4 @@ Shock is for scientific data. One of the challenges of large volume scientific d
 
 **Most importantly Shock is still very much in development. Be patient and contribute.**
 
-Shock is actively being developed at github.com/MG-RAST/Shock.
+Shock is actively being developed at [GitHub](http://github.com/MG-RAST/Shock).
