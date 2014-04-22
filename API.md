@@ -23,11 +23,11 @@
 
 #####POST
  
-- [/node](#post_node)  create node
+- /node create node
 
 #####DELETE
 
-- [/node/&lt;node_id&gt;]()  delete node
+- /node/&lt;node_id&gt; delete node
 
 <br>
 
