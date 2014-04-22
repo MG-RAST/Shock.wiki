@@ -127,7 +127,7 @@ __Note__: Authentication is required for most of these commands
     curl -X POST --data-binary @<path_to_data_file> http://<host>[:<port>]/node
         (note: Posting an empty file in this way will result in an empty node with no file rather than an empty node with an empty file)
 
-    # copying data file from another node
+    # create node by copying data file from another node, optionally specify copy_indexes=1 to additionally copy indexes from parent node
     curl -X POST -F "copy_data=<copy_node_id>" http://<host>[:<port>]/node
 
     # copying node (and it's attributes) from one shock server to another shock server
