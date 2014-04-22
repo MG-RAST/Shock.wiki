@@ -6,21 +6,20 @@
 
 #####GET
 
-- [/](#get_slash)  resource listing
-- [/assets]() js, img, css, README.md
-- [/documentation.html]() this documentation
+- / resource listing
+- /wiki/ this documentation
 
-- [/node](#get_nodes)  list nodes, query
-- [/node/&lt;node_id&gt;](#get_node)  view node, download file (full or partial)
-- [/node/&lt;node_id&gt;/acl]()  view node acls
-- [/node/&lt;node_id&gt;/acl/&lt;type&gt;]()  view node acls of type &lt;type&gt;
+- /node  list nodes, query
+- /node/&lt;node_id&gt;  view node, download file (full or partial)
+- /node/&lt;node_id&gt;/acl  view node acls
+- /node/&lt;node_id&gt;/acl/&lt;type&gt;  view node acls of type &lt;type&gt;
 
 #####PUT
 
-- [/node/&lt;node_id&gt;](#put_node)  modify node
-- [/node/&lt;node_id&gt;/acl]()  modify node acls
-- [/node/&lt;node_id&gt;/acl/&lt;type&gt;]()  modify node acls of type &lt;type&gt;
-- [/node/&lt;node_id&gt;/index/&lt;type&gt;]()  create node indexes
+- /node/&lt;node_id&gt;  modify node
+- /node/&lt;node_id&gt;/acl  modify node acls
+- /node/&lt;node_id&gt;/acl/&lt;type&gt;  modify node acls of type &lt;type&gt;
+- /node/&lt;node_id&gt;/index/&lt;type&gt;  create node indexes
 
 #####POST
  
@@ -239,7 +238,6 @@ All responses from Shock currently are in the following encoding.
     "total_count": &lt;int: paginated requests only&gt;
   }
 
-<a name="get_slash"/>
 <br>
 ### GET /
 
@@ -253,7 +251,6 @@ Description of resources available through this api
 
     {"resources":["node"],"url":"http://localhost:7445/","documentation":"http://localhost:7445/documentation.html","contact":"admin@host.com","id":"Shock","type":"Shock"}
 
-<a name="post_node"/>
 <br>
 ### POST /node
 
@@ -276,7 +273,6 @@ Create node
         "status": <http status of response (also set in headers)>
     } 
 
-<a name="get_nodes"/>
 <br>
 ### GET /node
 
@@ -316,7 +312,6 @@ Multiple attributes can be selected in a single query and are treated as AND ope
       "total_count": <count>
     }
 
-<a name="get_node"/>
 <br>
 ### GET /node/&lt;node_id&gt;
 
@@ -338,7 +333,6 @@ View node, download file (full or partial)
         "status": <http status of request>
     }
 
-<a name="put_node"/>
 <br>
 ### PUT /node/&lt;node_id&gt;
 
