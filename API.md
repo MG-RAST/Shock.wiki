@@ -6,9 +6,8 @@
 
 #####GET
 
-- / resource listing
-- /wiki/ this documentation
-
+- /  resource listing
+- /wiki/  this documentation
 - /node  list nodes, query
 - /node/&lt;node_id&gt;  view node, download file (full or partial)
 - /node/&lt;node_id&gt;/acl  view node acls
