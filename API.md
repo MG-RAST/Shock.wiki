@@ -123,9 +123,10 @@ __Note__: Authentication is required for most of these commands
     # with file, using multipart form
     curl -X POST -F "upload=@<path_to_data_file>" http://<host>[:<port>]/node
 
-    # with file, without using multipart form
+    # with file, without using multipart form (not recommended for use with curl!)
     curl -X POST --data-binary @<path_to_data_file> http://<host>[:<port>]/node
-        (note: Posting an empty file in this way will result in an empty node with no file rather than an empty node with an empty file)
+        (note: This request format is not recommended for use with curl because curl will read the entire file into memory before sending. Conversely, other programming languages and applications have the opposite issue, reading the entire file into memory for a form POST but not this POST format.)
+        (also note: Posting an empty file in this way will result in an empty node with no file rather than an empty node with an empty file)
 
     # create node by copying data file from another node, optionally specify copy_indexes=1 to additionally copy indexes from parent node
     curl -X POST -F "copy_data=<copy_node_id>" http://<host>[:<port>]/node
