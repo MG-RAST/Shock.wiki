@@ -175,7 +175,7 @@ __Note__: Authentication is required for most of these commands
     curl -X GET http://<host>[:<port>]/node/<node_id>?download&seek=<seek>&length=<length>
         (note: exluding seek position defaults to an offset of zero bytes, exluding length position defaults to remainder of file being returned)
 
-    # retrieve pre-authorized download url (returns 1 time use download url that does not require auth)
+    # retrieve pre-authorized download url (returns 1-time use download url that does not require auth and is valid for 24 hours)
     curl -X GET http://<host>[:<port>]/node/<node_id>?download_url
 
     # download entire bam file in human readable sam alignments
