@@ -186,7 +186,7 @@ __Note__: Authentication is required for most of these commands
 
     # download bam alignments with selected arguments supported by "samtools view"
     curl -X GET http://<host>[:<port>]/node/<node_id>?download&index=bai&head&headonly&count&flag=[INT]&lib=[STR]&mapq=[INT]&readgroup=[STR]
-    (note: All the arguments are optional and can be used with or without the region, but the index=bai is required)
+        (note: All the arguments are optional and can be used with or without the region, but the index=bai is required)
     
 <br>
 #### Node acls: 
@@ -223,6 +223,16 @@ __Note__: Authentication is required for most of these commands
 
     # by attribute key value, limit 10, offset 10
     curl -X GET http://<host>[:<port>]/node?query&<key>=<value>&limit=10&offset=10
+
+    # by any key value (this allows querying of fields outside of attributes section)
+    curl -X GET http://<host>[:<port>]/node?querynode&<key>=<value>
+
+    # by ACL's (enter users-ids or uuids as comma-separated list, this works for query or querynode)
+    curl -X GET http://<host>[:<port>]/node?querynode&[ owner | read | write | delete ]=<user-ids_or_uuids>
+        (note: resultant set is a subset of the nodes that are viewable to the authenticated user)
+
+    # by public ACL's (returns nodes that have a public setting for the given ACL)
+    curl -X GET http://<host>[:<port>]/node?querynode&[ public_owner | public_read | public_write | public_delete ]=1
 
 <br>
 
