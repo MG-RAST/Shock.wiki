@@ -134,7 +134,7 @@ __Note__: Authentication is required for most of these commands
     # create node by copying data file from another node, optionally specify copy_indexes=1 to additionally copy indexes from parent node
     curl -X POST -F "copy_data=<copy_node_id>" http://<host>[:<port>]/node
 
-    # copying node from one shock server to another shock server, by default this copies data and attributes - use post_data=0 or post_attr=0 to turn disable either
+    # copying node from one shock server to another shock server, by default this copies data and attributes - add &post_data=0 and/or &post_attr=0 to the url to disable either
 	(note: if the destination shock server requires authentication, you must provide authentication in your GET request and the credentials will be passed along to the destination shock server.)
     curl -X GET http://<host>[:<port>]/node/<node_id>?download_post&post_url=http://<destination_host>[:<destination_port>]/node
 
