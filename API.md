@@ -2,7 +2,7 @@
 
 #####OPTIONS
 
-- all options request respond with CORS headers and 200 OK
+- all options requests respond with CORS headers and 200 OK
 
 #####GET
 
@@ -117,9 +117,12 @@ __Note__: Authentication is required for most of these commands
     # without file or attributes
     curl -X POST http://<host>[:<port>]/node
 
-    # with attributes
+    # with attributes file
     curl -X POST -F "attributes=@<path_to_json_file>" http://<host>[:<port>]/node
-    
+
+    # with attributes string
+    curl -X POST -F 'attributes_str={ "id": 10 }' http://<host>[:<port>]/node
+
     # with file, using multipart form
     curl -X POST -F "upload=@<path_to_data_file>" http://<host>[:<port>]/node
 
@@ -131,7 +134,7 @@ __Note__: Authentication is required for most of these commands
     # create node by copying data file from another node, optionally specify copy_indexes=1 to additionally copy indexes from parent node
     curl -X POST -F "copy_data=<copy_node_id>" http://<host>[:<port>]/node
 
-    # copying node (and it's attributes) from one shock server to another shock server
+    # copying node from one shock server to another shock server, by default this copies data and attributes - use post_data=0 or post_attr=0 to turn disable either
 	(note: if the destination shock server requires authentication, you must provide authentication in your GET request and the credentials will be passed along to the destination shock server.)
     curl -X GET http://<host>[:<port>]/node/<node_id>?download_post&post_url=http://<destination_host>[:<destination_port>]/node
 
@@ -161,6 +164,9 @@ __Note__: Authentication is required for most of these commands
 
     # download file
     curl -X GET http://<host>[:<port>]/node/<node_id>?download
+
+    # download file as data stream (not as a file attachment)
+    curl -X GET http://<host>[:<port>]/node/<node_id>?download_raw
 
     # download first 1mb of file
     curl -X GET http://<host>[:<port>]/node/<node_id>?download&index=size&part=1
