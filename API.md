@@ -134,7 +134,7 @@ __Note__: Authentication is required for most of these commands
     # create node by copying data file from another node, optionally specify copy_indexes=1 to additionally copy indexes from parent node
     curl -X POST -F "copy_data=<copy_node_id>" http://<host>[:<port>]/node
 
-    # create a "subset" node which is a node where the data source is composed of a subset of indexes from a parent node
+    # create a "subset" node which is a node where the data source is composed of a subset of indices from a parent node
     curl -X POST -F "parent_node=<parent_node_id>" -F "parent_index=<index>" -F "subset_indices=@<path_to_file>" http://<host>[:<port>]/node
 
     # copying node from one shock server to another shock server, by default this copies data and attributes - add &post_data=0 and/or &post_attr=0 to the url to disable either
