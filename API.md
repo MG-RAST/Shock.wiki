@@ -143,18 +143,19 @@ __Note__: Authentication is required for most of these commands
         (note: The action_type is one of keep_file (node points to file path given), copy_file (file is copied to shock data directory), or move_file (file is moved to shock data directory).  The move_file action only works if user running Shock has permissions to move the file.)
     
     # with file upload in N parts (part uploads may be done in parallel and out of order)
-    curl -X POST -F "parts=N" http://<host>[:<port>]/node
+    curl -X POST -F "parts=N" -F "file_name=<file_name>" http://<host>[:<port>]/node
     curl -X PUT -F "1=@<file_part_1>" http://<host>[:<port>]/node/<node_id>
     curl -X PUT -F "2=@<file_part_2>" http://<host>[:<port>]/node/<node_id>
     ...
     curl -X PUT -F "N=@<file_part_N>" http://<host>[:<port>]/node/<node_id>
 	
     # with file upload in N parts where N is unknown at node creation time (part uploads may be done in parallel and out of order)
-    curl -X POST -F "parts=unknown" http://<host>[:<port>]/node
+    curl -X POST -F "parts=unknown" -F "file_name=<file_name>" http://<host>[:<port>]/node
     curl -X PUT -F "1=@<file_part_1>" http://<host>[:<port>]/node/<node_id>
     curl -X PUT -F "2=@<file_part_2>" http://<host>[:<port>]/node/<node_id>
     ...
     curl -X PUT -F "parts=close" http://<host>[:<port>]/node/<node_id>
+        (note: file_name is an optional parameter for files uploaded in parts. The file name will default to the node id if it is not set.)
 
 <br>
 #### Node retrieval ([details](#get_node)):
