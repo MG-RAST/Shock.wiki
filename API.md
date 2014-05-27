@@ -365,7 +365,8 @@ Modify node, create index
  
 **Modify:** 
 
- - **Once the file or attributes of a node are set they are immutiable.**
+ - **Once the file of a node is set, it is immutable.**
+ - node attributes can be over-written
  - accepts multipart/form-data encoded 
  - to set attributes include file field named "attributes" containing a json file of attributes
  - to set file include file field named "upload" containing any file **or** include field named "path" containing the file system path to the file accessible from the Shock server
