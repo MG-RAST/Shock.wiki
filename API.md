@@ -63,21 +63,30 @@ Data Types
     
     {
         "data": {
-            "attributes": null, 
+            "attributes": null,
+            "created_on" : "2014-06-16T11:08:17.955-05:00",
             "file": {
-                "checksum": {}, 
-                "format": "", 
-                "name": "", 
-                "size": 0, 
-                "virtual": false, 
+                "checksum": {},
+                "format": "",
+                "name": "",
+                "size": 0,
+                "virtual": false,
                 "virtual_parts": []
-            }, 
-            "id": "130cadb5-9435-4bd9-be13-715ec40b2bb5", 
-            "relatives": [], 
-            "type": [], 
-            "version": "4da883924aa8ae9eb95f6cd247f2f554"
-        }, 
-        "error": null, 
+            },
+            "id": "130cadb5-9435-4bd9-be13-715ec40b2bb5",
+            "indexes" : {
+                "size" : {
+                    "total_units" : 100,
+                    "average_unit_size" : 1048576
+                }
+            }
+            "last_modified" : "2014-06-16T11:25:16.535-05:00",
+            "linkages" : [],
+            "tags" : [],
+            "type": basic,
+            "version": "aabfee3e4291a649c00984451e1ff891"
+        },
+        "error": null,
         "status": 200
     }
 
