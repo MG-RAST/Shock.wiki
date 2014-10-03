@@ -25,8 +25,7 @@
 
 #####PUT
 
-- Permitted by: admin, node owner, users in write ACL, or everyone if node is publicly writable
-- Examples:
+- Permitted by: admin, node owner, users in write ACL, or everyone if node is publicly writable:
   - /node/&lt;node_id&gt;  modify node (e.g. update attributes of existing node)
   - /node/&lt;node_id&gt;/acl  modify node acls
   - /node/&lt;node_id&gt;/acl/&lt;type&gt;  modify node acls of type &lt;type&gt;
