@@ -43,9 +43,8 @@
 <br>
 <br>
 
-NOTE: Although a node may be designated as publicly readable, writable, or
-      deletable, user authentication may still be required depending on the
-      Shock server's configuration.
+NOTE: Although a node may be designated as publicly readable, writable, or deletable, user authentication may still be required  to perform the operation depending on the Shock server's configuration.
+<br>
 <br>
 
 Authentication:
