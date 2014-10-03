@@ -2,7 +2,7 @@
 
 #####OPTIONS
 
-######Permitted by: everyone
+  ######Permitted by: everyone
 - all options requests respond with CORS headers and 200 OK
 
 #####POST
