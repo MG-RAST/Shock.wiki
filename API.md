@@ -2,26 +2,22 @@
 
 #####OPTIONS
 
-- Permitted by: everyone
-- Examples:
+- Permitted by everyone:
   - all options requests respond with CORS headers and 200 OK
 
 
 #####POST
 
-- Permitted by: everyone
-- Examples:
-  - /node create node
+- Permitted by everyone:
+  - /node  create node
 
 #####GET
 
-- Permitted by: everyone
-- Examples:
-  - / resource listing
+- Permitted by everyone:
+  - /  resource listing
   - /wiki/  this documentation
 
-- Permitted by: admin, node owner, users in read ACL, or everyone if node is publicly readable
-- Examples:
+- Permitted by admin, node owner, users in read ACL, or everyone if node is publicly readable:
   - /node  list nodes, query
   - /node/&lt;node_id&gt;  view node, download file (full or partial)
   - /node/&lt;node_id&gt;/acl  view node acls
@@ -38,17 +34,14 @@
 
 #####DELETE
 
-- Permitted by: admin, node owner, users in delete ACL, or everyone if node is publicly deletable
-- Examples:
-  - /node/&lt;node_id&gt; delete node
+- Permitted by: admin, node owner, users in delete ACL, or everyone if node is publicly deletable:
+  - /node/&lt;node_id&gt;  delete node
 
-- Permitted by: admin, node owner, users in write ACL, or everyone if node is publicly writable
-- Examples:
-  - /node/&lt;node_id&gt;/inde/&lt;type&gt; delete node index
+- Permitted by: admin, node owner, users in write ACL, or everyone if node is publicly writable:
+  - /node/&lt;node_id&gt;/inde/&lt;type&gt;  delete node index
 
-- Permitted by: admin, node owner, users in write ACL, or everyone if node is publicly writable
-- Examples:
-  - /node/&lt;node_id&gt;/acl/&lt;type&gt;?users=<user-ids_or_uuids> delete users from ACL
+- Permitted by: admin, node owner, users in write ACL, or everyone if node is publicly writable:
+  - /node/&lt;node_id&gt;/acl/&lt;type&gt;?users=&lt;user-ids_or_uuids&gt;  delete users from ACL
 
 
 NOTE: Although a node may be designated as publicly readable, writable, or
