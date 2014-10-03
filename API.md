@@ -11,10 +11,12 @@
 - Permitted by everyone:
   - /node  create node
 
-#####GET
+#####POST
 
 - Permitted by everyone:
   - /node  create node
+
+#####GET
 
 - Permitted by everyone:
   - /  resource listing
