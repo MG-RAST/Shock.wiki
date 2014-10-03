@@ -16,30 +16,6 @@
   - /  resource listing
   - /wiki/  this documentation
 
-- Permitted by admin, node owner:
-  - /node
-  - /node/
-  - /node/
-  - /node/
-
-#####GET
-
-- Permitted by everyone:
-  - /  resource listing
-  - /wiki/  this documentation
-
-- Permitted by admin, node owner, users in read ACL, or everyone if node is publicly readable:
-  - /node
-  - /node/
-  - /node/
-  - /node/
-
-#####GET
-
-- Permitted by everyone:
-  - /  resource listing
-  - /wiki/  this documentation
-
 - Permitted by admin, node owner, users in read ACL, or everyone if node is publicly readable:
   - /node  list nodes, query
   - /node/&lt;node_id&gt;  view node, download file (full or partial)
@@ -64,7 +40,7 @@
 
 - Permitted by: admin, node owner, users in write ACL, or everyone if node is publicly writable:
   - /node/&lt;node_id&gt;/acl/&lt;type&gt;?users=&lt;user-ids_or_uuids&gt;  delete users from ACL
-
+<br>
 
 NOTE: Although a node may be designated as publicly readable, writable, or
       deletable, user authentication may still be required depending on the
