@@ -15,7 +15,7 @@
 
 - Permitted by everyone:
   - /  resource listing
-  - /wiki/
+  - /wiki/  this documentation
 
 #####GET
 
