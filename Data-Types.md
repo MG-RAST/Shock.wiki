@@ -6,7 +6,7 @@ Example:
 ```bash
 "attributes": {
       "type": "data-library",
-      "data-library-name": "Solr M5NR",
+      "name": "Solr M5NR",
       "version": "1",
       "description": "Solr M5NR v1 with Solr v4.10.3",
       "member": "1/1",
@@ -20,7 +20,7 @@ Example:
 
 Required fields:<br>
 **type=data-library** Application Scope/Name<br>
-**data-library-name=\<string>** (e.g. “M5NR”, or “Bowtie index of human genome”)<br>
+**name=\<string>** (e.g. “M5NR”, or “Bowtie index of human genome”)<br>
 **version=\<string>** (version number, date or similar of the data-library-name)<br>
 
 Optional fields:<br>
