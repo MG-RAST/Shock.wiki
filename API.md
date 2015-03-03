@@ -157,6 +157,12 @@ __Note__: Authentication is required for most of these commands
         (note: This request format is not recommended for use with curl because curl will read the entire file into memory before sending it. Conversely, other programming languages and applications have the opposite issue, reading the entire file into memory for a form POST but not this POST format.)
         (also note: Posting an empty file in this way will result in an empty node with no file rather than an empty node with an empty file)
 
+    # with gzip compressed file, to be uncompressed in node
+    curl -X POST -F "gzip=@<path_to_data_file>" http://<host>[:<port>]/node
+
+    # with bzip2 compressed file, to be uncompressed in node
+    curl -X POST -F "bzip2=@<path_to_data_file>" http://<host>[:<port>]/node
+
     # create node by copying data file from another node, optionally specify copy_indexes=1 to additionally copy indexes from parent node
     curl -X POST -F "copy_data=<copy_node_id>" http://<host>[:<port>]/node
 
@@ -185,6 +191,10 @@ __Note__: Authentication is required for most of these commands
     ...
     curl -X PUT -F "parts=close" http://<host>[:<port>]/node/<node_id>
         (note: file_name is an optional parameter for files uploaded in parts. The file name will default to the node id if it is not set.)
+
+    # with compressed file in N parts (unknown or given), to be uncompressed in node when parts completed
+    curl -X POST -F "parts=N" -F "compressed=gzip" http://<host>[:<port>]/node
+    curl -X POST -F "parts=unknown" -F "compressed=bzip2" http://<host>[:<port>]/node
 
 <br>
 #### Node retrieval ([details](#get_node)):
