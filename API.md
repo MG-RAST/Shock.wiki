@@ -193,8 +193,8 @@ __Note__: Authentication is required for most of these commands
         (note: file_name is an optional parameter for files uploaded in parts. The file name will default to the node id if it is not set.)
 
     # with compressed file in N parts (unknown or given), to be uncompressed in node when parts completed
-    curl -X POST -F "parts=N" -F "compressed=gzip" http://<host>[:<port>]/node
-    curl -X POST -F "parts=unknown" -F "compressed=bzip2" http://<host>[:<port>]/node
+    curl -X POST -F "parts=N" -F "compression=gzip" http://<host>[:<port>]/node
+    curl -X POST -F "parts=unknown" -F "compression=bzip2" http://<host>[:<port>]/node
 
 <br>
 #### Node retrieval ([details](#get_node)):
