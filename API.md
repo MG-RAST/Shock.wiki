@@ -221,6 +221,12 @@ __Note__: Authentication is required for most of these commands
     curl -X GET http://<host>[:<port>]/node/<node_id>?download&seek=<seek>&length=<length>
         (note: exluding seek position defaults to an offset of zero bytes, exluding length position defaults to remainder of file being returned)
 
+    # download fastq sequence file in fasta format
+    curl -X GET http://<host>[:<port>]/node/<node_id>?download&filter=fq2fa
+
+    # download sequence file (fasta or fastq) with anonymous unique header IDs
+    curl -X GET http://<host>[:<port>]/node/<node_id>?download&filter=anonymize
+
     # download file in compressed format, works with all the above options
     curl -X GET http://<host>[:<port>]/node/<node_id>?download&compression=<zip|gzip>
 
