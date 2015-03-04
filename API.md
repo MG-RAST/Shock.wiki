@@ -196,6 +196,10 @@ __Note__: Authentication is required for most of these commands
     curl -X POST -F "parts=N" -F "compression=gzip" http://<host>[:<port>]/node
     curl -X POST -F "parts=unknown" -F "compression=bzip2" http://<host>[:<port>]/node
 
+    # create multiple nodes from a node with an archive file, supports: zip, tar, tar.gz, tar.bz2
+    # if an attributes file is included it will be applied to all the created nodes
+    curl -X POST -F "unpack_node=<archive_node_id>" -F "archive_format=<format>" http://<host>[:<port>]/node
+
 <br>
 #### Node retrieval ([details](#get_node)):
 
