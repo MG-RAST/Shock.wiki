@@ -259,18 +259,12 @@ __Note__: Authentication is required for most of these commands
     # changing owner (chown)
     curl -X PUT http://<host>[:<port>]/node/<node_id>/acl/owner?users=<user-id_or_uuid>
 
-    # adding user to all acls (except owner)
-    curl -X PUT http://<host>[:<port>]/node/<node_id>/acl/all?users=<user-ids_or_uuids>
+    # adding user to acls
+    curl -X PUT http://<host>[:<port>]/node/<node_id>/acl/[ all | read | write | delete ]?users=<user-ids_or_uuids>  
 
-    # adding user to specific acls
-    curl -X PUT http://<host>[:<port>]/node/<node_id>/acl/[ read | write | delete ]?users=<user-ids_or_uuids>
-    
-    # deleting user from all acls (except owner)
-    curl -X DELETE http://<host>[:<port>]/node/<node_id>/acl/all?users=<user-ids_or_uuids>    
-    
-    # deleting user to specific acls
-    curl -X DELETE http://<host>[:<port>]/node/<node_id>/acl/[ read | write | delete ]?users=<user-ids_or_uuids>
-    
+    # deleting user to acls
+    curl -X DELETE http://<host>[:<port>]/node/<node_id>/acl/[ all | read | write | delete ]?users=<user-ids_or_uuids>
+
 <br>
 #### Querying ([details](#get_nodes)):
 
