@@ -10,6 +10,7 @@ Example:
       "version": "1",
       "description": "Solr M5NR v1 with Solr v4.10.3",
       "member": "1/1",
+      "project": "production",
       "provenance": {
         "creation_type": "manual",
         "note": "tar -zcvf solr-m5nr_v1_solr_v4.10.3.tgz -C /mnt/m5nr_1/data/index/ ."
