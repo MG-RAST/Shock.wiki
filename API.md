@@ -416,7 +416,20 @@ Modify node, create index
    
 ##### example	
   
-	curl -X PUT [ see Authentication ] [ -F "attributes=@<path_to_json>" ( -F "upload=@<path_to_data_file>" || -F "path=<path_to_file>") ] http://<host>[:<port>]/node/<node_id>
+	# update attributes
+	curl -X PUT -F "attributes=@<path_to_json>" http://<host>[:<port>]/node/<node_id>
+	
+	# add file
+	curl -X PUT ( -F "upload=@<path_to_data_file>" || -F "path=<path_to_file>") http://<host>[:<port>]/node/<node_id>
+        
+        # change filename
+	curl -X PUT -F "file_name=<new_file_name>" http://<host>[:<port>]/node/<node_id>
+	
+	# add / update expiration
+	curl -X PUT -F "expiration=<\d+[MHD]>" http://<host>[:<port>]/node/<node_id>
+
+        # remove expiration
+	curl -X PUT -F "remove_expiration=true" http://<host>[:<port>]/node/<node_id>
 
   
 ##### returns
