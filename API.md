@@ -237,6 +237,10 @@ __Note__: Authentication is required for most of these commands
     # retrieve pre-authorized download url (returns 1-time use download url that does not require auth and is valid for 24 hours)
     curl -X GET http://<host>[:<port>]/node/<node_id>?download_url
 
+    # download multiple files in a single archive format (zip or tar)
+    # use download_url with a standard query, this returns 1-time use download url for archive of files
+    curl -X GET http://<host>[:<port>]/node?query&download_url&archive=zip&<key>=<value>
+
     # download entire bam file in human readable sam alignments
     curl -X GET http://<host>[:<port>]/node/<node_id>?download&index=bai
 
