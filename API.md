@@ -240,6 +240,8 @@ __Note__: Authentication is required for most of these commands
     # download multiple files in a single archive format (zip or tar)
     # use download_url with a standard query, this returns 1-time use download url for archive of files
     curl -X GET http://<host>[:<port>]/node?query&download_url&archive=zip&<key>=<value>
+    # use download_url with a POST and list of node ids, this returns 1-time use download url for archive of files
+    curl -X POST -F "download_url=1" -F "archive_format=zip" -F "ids=<node_id_1>,<node_id_2>,<...>" http://<host>[:<port>]/node
 
     # download entire bam file in human readable sam alignments
     curl -X GET http://<host>[:<port>]/node/<node_id>?download&index=bai
