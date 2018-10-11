@@ -1,16 +1,16 @@
 ### API Routes (default port 7445):
 
-#####OPTIONS
+##### OPTIONS
 
 - Permitted by everyone:
   - all options requests respond with CORS headers and 200 OK
 
-#####POST
+##### POST
 
 - Permitted by everyone:
   - /node  create node
 
-#####GET
+##### GET
 
 - Permitted by everyone:
   - /  resource listing
@@ -22,7 +22,7 @@
   - /node/&lt;node_id&gt;/acl  view node acls
   - /node/&lt;node_id&gt;/acl/&lt;type&gt;  view node acls of type &lt;type&gt;
 
-#####PUT
+##### PUT
 
 - Permitted by: admin, node owner, users in write ACL, or everyone if node is publicly writable:
   - /node/&lt;node_id&gt;  modify node (e.g. update attributes of existing node)
@@ -30,7 +30,7 @@
   - /node/&lt;node_id&gt;/acl/&lt;type&gt;  modify node acls of type &lt;type&gt;
   - /node/&lt;node_id&gt;/index/&lt;type&gt;  create node indexes
 
-#####DELETE
+##### DELETE
 
 - Permitted by: admin, node owner, users in delete ACL, or everyone if node is publicly deletable:
   - /node/&lt;node_id&gt;  delete node
@@ -108,6 +108,7 @@ Data Types
     }
 
 <br>
+
 ### Index:
 
 Currently available index types include: size (virtual, does not require index creation), line, column (for tabbed files), chunkrecord and record (for sequence file types), bai (bam index), and subset (based on an existing index)
@@ -201,6 +202,7 @@ __Note__: Authentication is required for most of these commands
     curl -X POST -F "unpack_node=<archive_node_id>" -F "archive_format=<format>" http://<host>[:<port>]/node
 
 <br>
+
 #### Node retrieval ([details](#get_node)):
 
     # node information
@@ -254,6 +256,7 @@ __Note__: Authentication is required for most of these commands
         (note: All the arguments are optional and can be used with or without the region, but the index=bai is required)
     
 <br>
+
 #### Node acls: 
 
     # view all acls
@@ -272,6 +275,7 @@ __Note__: Authentication is required for most of these commands
     curl -X DELETE http://<host>[:<port>]/node/<node_id>/acl/[ all | read | write | delete ]?users=<user-ids_or_uuids>
 
 <br>
+
 #### Querying ([details](#get_nodes)):
 
     # by attribute key value
@@ -299,6 +303,7 @@ API
 ---
 
 ### Response wrapper:
+
 All responses from Shock currently are in the following encoding. 
 
   {
@@ -311,6 +316,7 @@ All responses from Shock currently are in the following encoding.
   }
 
 <br>
+
 ### GET /
 
 Description of resources available through this api
@@ -324,6 +330,7 @@ Description of resources available through this api
     {"resources":["node"],"url":"http://localhost:7445/","documentation":"http://localhost:7445/documentation.html","contact":"admin@host.com","id":"Shock","type":"Shock"}
 
 <br>
+
 ### POST /node
 
 Create node
@@ -346,6 +353,7 @@ Create node
     } 
 
 <br>
+
 ### GET /node
 
 List nodes
@@ -385,6 +393,7 @@ Multiple attributes can be selected in a single query and are treated as AND ope
     }
 
 <br>
+
 ### GET /node/&lt;node_id&gt;
 
 View node, download file (full or partial)
@@ -406,6 +415,7 @@ View node, download file (full or partial)
     }
 
 <br>
+
 ### PUT /node/&lt;node_id&gt;
 
 Modify node, create index
@@ -447,6 +457,7 @@ Modify node, create index
     }
 
 <br>
+
 **Create index:**
 
  - Currently available index types include: size (virtual, does not require index creation), line, column (for tabbed files), chunkrecord and record (for sequence file types), bai (bam index), and subset (based on an existing index)
@@ -459,6 +470,7 @@ Modify node, create index
 	curl -X PUT [ see Authentication ] http://<host>[:<port>]/node/<node_id>?index=<type> (deprecated)
 
 	If an index already exists, you should receive an error message telling you that.  To overwrite the existing index, add the parameter '?force_rebuild=1' to your PUT request.
+
 ##### returns
 
     {
