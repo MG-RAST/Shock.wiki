@@ -13,33 +13,33 @@
 ##### GET
 
 - Permitted by everyone:
-  - /  resource listing
-  - /wiki/  this documentation
+  - `/`  resource listing
+  - `/wiki/`  this documentation
 
 - Permitted by admin, node owner, users in read ACL, or everyone if node is publicly readable:
-  - /node  list nodes, query
-  - /node/&lt;node_id&gt;  view node, download file (full or partial)
-  - /node/&lt;node_id&gt;/acl  view node acls
-  - /node/&lt;node_id&gt;/acl/&lt;type&gt;  view node acls of type &lt;type&gt;
+  - `/node`  list nodes, query
+  - `/node/<node_id>`  view node, download file (full or partial)
+  - `/node/<node_id>/acl`  view node acls
+  - `/node/<node_id>/acl/<type>`  view node acls of type `<type>`
 
 ##### PUT
 
 - Permitted by: admin, node owner, users in write ACL, or everyone if node is publicly writable:
-  - /node/&lt;node_id&gt;  modify node (e.g. update attributes of existing node)
-  - /node/&lt;node_id&gt;/acl  modify node acls
-  - /node/&lt;node_id&gt;/acl/&lt;type&gt;  modify node acls of type &lt;type&gt;
-  - /node/&lt;node_id&gt;/index/&lt;type&gt;  create node indexes
+  - `/node/<node_id>`  modify node (e.g. update attributes of existing node)
+  - `/node/<node_id>/acl`  modify node acls
+  - `/node/<node_id>/acl/<type>`  modify node acls of type `<type>`
+  - `/node/<node_id>/index/<type>`  create node indexes
 
 ##### DELETE
 
 - Permitted by: admin, node owner, users in delete ACL, or everyone if node is publicly deletable:
-  - /node/&lt;node_id&gt;  delete node
+  - `/node/<node_id>`  delete node
 
 - Permitted by: admin, node owner, users in write ACL, or everyone if node is publicly writable:
-  - /node/&lt;node_id&gt;/inde/&lt;type&gt;  delete node index
+  - `/node/<node_id>/inde/<type>`  delete node index
 
 - Permitted by: admin, node owner, users in write ACL, or everyone if node is publicly writable:
-  - /node/&lt;node_id&gt;/acl/&lt;type&gt;?users=&lt;user-ids_or_uuids&gt;  delete users from ACL
+  - `/node/<node_id>/acl/<type>?users=<user-ids_or_uuids>`  delete users from ACL
 <br>
 <br>
 
@@ -307,12 +307,12 @@ API
 All responses from Shock currently are in the following encoding. 
 
   {
-    "data": &lt;JSON or null&gt;,
-    "error": &lt;string or null: error message&gt;,
-    "status": &lt;int: http status code&gt;,
-    "limit": &lt;int: paginated requests only&gt;, 
-    "offset": &lt;int: paginated requests only&gt;,
-    "total_count": &lt;int: paginated requests only&gt;
+    "data": <JSON or null>,
+    "error": <string or null: error message>,
+    "status": <int: http status code>,
+    "limit": <int: paginated requests only>, 
+    "offset": <int: paginated requests only>,
+    "total_count": <int: paginated requests only>
   }
 
 <br>
@@ -394,7 +394,7 @@ Multiple attributes can be selected in a single query and are treated as AND ope
 
 <br>
 
-### GET /node/&lt;node_id&gt;
+### GET /node/<node_id>
 
 View node, download file (full or partial)
 
@@ -416,7 +416,7 @@ View node, download file (full or partial)
 
 <br>
 
-### PUT /node/&lt;node_id&gt;
+### PUT /node/<node_id>
 
 Modify node, create index
 
