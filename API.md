@@ -29,7 +29,7 @@
   - `/node/<node_id>/acl`  modify node acls
   - `/node/<node_id>/acl/<type>`  modify node acls of type `<type>`
   - `/node/<node_id>/index/<type>`  create node indexes
-  - `/node/<node_id>/index/<type>?indexFormat=<string>`  upload node index
+  - `/node/<node_id>/index/<type>?upload` upload node index
 
 ##### DELETE
 
@@ -535,9 +535,14 @@ Modify node, create index
 
 <br>
 
-**upload index:**
+**Upload index:**
+
+To upload an index, query field `?upload` and form field `upload=` both have to be used.
+
     
-    curl -X PUT [ see Authentication ] "upload=@<path_to_index_file>" http://<host>[:<port>]/node/<node_id>/index/<type>?indexFormat=<string>&avgUnitSize=<int64>&totalUnits=int64
+    curl -X PUT [ see Authentication ] -F "upload=@<path_to_index_file>" http://<host>[:<port>]/node/<node_id>/index/<type>?upload
+    
+    curl -X PUT [ see Authentication ] -F "upload=@<path_to_index_file>" http://<host>[:<port>]/node/<node_id>/index/<type>?upload&indexFormat=<string>&avgUnitSize=<int64>&totalUnits=int64
     
 
 
