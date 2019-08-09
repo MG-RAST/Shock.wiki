@@ -149,7 +149,7 @@ __Note__: Authentication is required for most of these commands
     curl -X POST -F "attributes=@<path_to_json_file>" http://<host>[:<port>]/node
 
     # with attributes string
-    curl -X POST -F 'attributes_str={ "id": 10 }' http://<host>[:<port>]/node
+    curl -X PUT -F 'attributes_str={ "id": 10 }' http://<host>[:<port>]/node
 
     # with file, using multipart form
     curl -X POST -F "upload=@<path_to_data_file>" http://<host>[:<port>]/node
