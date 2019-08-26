@@ -18,7 +18,7 @@ docker exec -ti test_shock-mongo_1 bash
 
 use ShockDB;
 db.Users.insert({ username: "admin", password: "secret" , shock_admin: true }) 
-db.Users.insert({ username: "user1", password: "secret" , shock_admin: true }) 
+db.Users.insert({ username: "user1", password: "secret" , shock_admin: false }) 
 db.Users.findOne()
 ```
 
