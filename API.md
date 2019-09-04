@@ -159,16 +159,12 @@ __Note__: Authentication is required for most of these commands
         (note: This request format is not recommended for use with curl because curl will read the entire file into memory before sending it. Conversely, other programming languages and applications have the opposite issue, reading the entire file into memory for a form POST but not this POST format.)
         (also note: Posting an empty file in this way will result in an empty node with no file rather than an empty node with an empty file)
 
-    # 
-    curl -X POST http://<host>[:<port>]/node/${id}/locations/${locationname}
-    (note: this sets a location ${locationname} for the node ${id}; Locations are defined in the locations.yaml config file)
-
     # setting location tag
-    curl -X POST -H 'Authorization: <secret>'  -H "Content-Type: application/json"  http://<host>[:<port>]/node/${id}/locations -d '{"id":"Location" }
+    curl -X POST -H 'Authorization: <secret>'  -H "Content-Type: application/json"  http://<host>[:<port>]/node/${id}/locations -d '{"id":"Location1" }'
+    (note: this sets a location id Location1 for the node ${id}; Locations are defined in the locations.yaml config file)
 
-   # Example: (with optional requested boolean and requestedDate) for node 96576d58-6e2d-4bf5-8edf-8224cf29291c
-   curl -X POST -H 'Authorization: <secret>'  -H "Content-Type: application/json"  "localhost:7445/node/96576d58-6e2d-4bf5-8edf-8224cf29291c/locations/" -d '{"id":"test1" ,  "requested": true, "requestedDate": "2018-09-22T12:42:31+07:00" }'
-,  "requested": true, "requestedDate": "2018-09-22T12:42:31+07:00" }'
+    # example with optional requested boolean and requestedDate for node 96576d58-6e2d-4bf5-8edf-8224cf29291c
+    curl -X POST -H 'Authorization: <secret>'  -H "Content-Type: application/json"  "localhost:7445/node/96576d58-6e2d-4bf5-8edf-8224cf29291c/locations/" -d '{"id":"test1" ,  "requested": true, "requestedDate": "2018-09-22T12:42:31+07:00" }' ,  "requested": true, "requestedDate": "2018-09-22T12:42:31+07:00" }'
 
     # with gzip compressed file, to be uncompressed in node
     curl -X POST -F "gzip=@<path_to_data_file>" http://<host>[:<port>]/node
