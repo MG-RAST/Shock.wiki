@@ -33,7 +33,7 @@ db.Users.update({ username: "user1"}, { $set : {password: "newsecret" }})
 For each user create base64-encoded credentials that can be used to access Shock.
 ```bash
 echo -n 'user1:secret' | base64
-curl -H 'Authorization: dXNlcjE6c2VjcmV0'  <shock-api>/node...
+curl -H 'Authorization: basic dXNlcjE6c2VjcmV0'  <shock-api>/node...
 ```
 
 
